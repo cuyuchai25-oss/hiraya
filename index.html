@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hiraya — Filipino Finds with a Purpose</title>
+  <meta name="description" content="Shop beautiful Filipino-made goods while supporting local artisans and community charity projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">A portion of every purchase goes to Filipino community programs <span>♡</span></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Hiraya home">
+        <span class="brand-mark">H</span>
+        <span>HIRAYA</span>
+      </a>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About our company</a>
+        <a href="#kanto">Kanto Luxe</a>
+        <a href="#credits">Game Credits</a>
+        <a href="#premium">Premium</a>
+      </div>
+      <div class="nav-actions">
+        <button class="text-button" id="loginButton">Log in</button>
+        <button class="cart-button" id="cartButton" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LOCAL GOODS · BIG HEART</p>
+        <h1>Made in the Philippines,<br><em>chosen with purpose.</em></h1>
+        <p class="hero-text">Thoughtfully made pieces from Filipino artisans, makers, and small local brands—delivered with love.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#shop">Shop the collection</a>
+          <a class="secondary-link" href="#about">Our story <span>→</span></a>
+        </div>
+        <div class="trust-row">
+          <div><strong>100%</strong><span>Filipino-made</span></div>
+          <div><strong>5%</strong><span>for charity</span></div>
+          <div><strong>1,200+</strong><span>happy shoppers</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="sun"></div>
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=85" alt="Filipino friends enjoying time together outdoors" />
+        <div class="impact-card">
+          <span class="impact-icon">♡</span>
+          <div><strong>₱18,460 raised</strong><small>for local communities</small></div>
+        </div>
+        <div class="made-card"><span>●</span> Proudly Pinoy</div>
+      </div>
+    </section>
+
+    <section class="category-strip" id="kanto">
+      <a href="#shop" class="category active"><span>✦</span> All picks</a>
+      <a href="#shop" class="category"><span>◉</span> Handmade</a>
+      <a href="#shop" class="category"><span>♨</span> Pantry</a>
+      <a href="#shop" class="category"><span>◆</span> Accessories</a>
+      <a href="#shop" class="category"><span>▣</span> Home & Living</a>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">MADE WITH LOVE</p><h2>Local favorites</h2></div>
+        <a href="#shop">View all <span>→</span></a>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promise" id="about">
+      <div class="promise-image">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85" alt="Filipino community members spending time together" />
+      </div>
+      <div class="promise-copy">
+        <p class="eyebrow">OUR PROMISE</p>
+        <h2>Every cart carries<br><em>a little more hope.</em></h2>
+        <p>Hiraya means hope and imagination. We bring Filipino-made products closer to you, while 5% of every sale helps support community food drives, education, and local livelihood programs.</p>
+        <a class="secondary-link" href="#credits">See our impact <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="extras" id="credits">
+      <article class="extra-card">
+        <p class="eyebrow">PLAY & DISCOVER</p>
+        <h3>Game Credits</h3>
+        <p>Top up your favorite games and earn 2× Hiraya points.</p>
+        <a href="#">Browse credits →</a>
+      </article>
+      <article class="extra-card dark" id="premium">
+        <p class="eyebrow">HIRAYA PLUS</p>
+        <h3>Premium Subscription</h3>
+        <p>Free shipping, member drops, and more local goodness.</p>
+        <a href="#">Explore plans →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand light" href="#top"><span class="brand-mark">H</span><span>HIRAYA</span></a>
+    <p>Supporting Filipino makers, one beautiful find at a time.</p>
+    <div><a href="#about">About</a><a href="#shop">Shop</a><a href="#">Contact</a></div>
+  </footer>
+
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="modal-close" data-close="loginModal" aria-label="Close">×</button>
+      <p class="eyebrow">WELCOME BACK</p>
+      <h2 id="loginTitle">Log in to Hiraya</h2>
+      <p>Login is required before checkout.</p>
+      <form id="loginForm">
+        <label>Email<input type="email" required placeholder="you@email.com" /></label>
+        <label>Password<input type="password" required placeholder="••••••••" /></label>
+        <button class="primary-button" type="submit">Log in & continue</button>
+      </form>
+    </div>
+  </div>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header"><h2>Your cart</h2><button data-close="cartPanel" aria-label="Close">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is waiting for something beautiful.</p></div>
+    <div class="cart-footer">
+      <div><span>Subtotal</span><strong id="cartSubtotal">₱0</strong></div>
+      <button class="primary-button" id="checkoutButton">Log in to checkout</button>
+    </div>
+  </aside>
+  <div class="toast" id="toast">Added to cart</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
